@@ -24,6 +24,50 @@ Its modules include:
 
 The exact functions and compatibility depend on the platform, installed components and build. See the project documentation and verification records during technical evaluation.
 
+## Linux application screenshots
+
+The following screenshots show representative areas of the Linux desktop application. They are provided as a visual product overview and do not, by themselves, establish release readiness or compatibility across Linux distributions.
+
+<p align="center">
+  <img src="assets/linux-screenshots/01-dashboard.png" width="240" alt="Linux application dashboard">
+  <img src="assets/linux-screenshots/02-video-converter.png" width="240" alt="Video converter">
+  <img src="assets/linux-screenshots/03-video-converter-details.png" width="240" alt="Video converter details">
+  <img src="assets/linux-screenshots/04-mp4-fast-start.png" width="240" alt="MP4 Fast Start">
+</p>
+<p align="center"><sub>Dashboard · Video Converter · Video Converter Details · MP4 Fast Start</sub></p>
+
+<p align="center">
+  <img src="assets/linux-screenshots/05-universal-downloader.png" width="240" alt="Universal Downloader">
+  <img src="assets/linux-screenshots/06-universal-downloader-details.png" width="240" alt="Universal Downloader details">
+  <img src="assets/linux-screenshots/07-picture-studio.png" width="240" alt="Picture Studio">
+  <img src="assets/linux-screenshots/08-picture-studio-settings.png" width="240" alt="Picture Studio settings">
+</p>
+<p align="center"><sub>Universal Downloader · Downloader Details · Picture Studio · Picture Studio Settings</sub></p>
+
+<p align="center">
+  <img src="assets/linux-screenshots/09-picture-studio-details.png" width="240" alt="Picture Studio details">
+  <img src="assets/linux-screenshots/10-audio-converter.png" width="240" alt="Audio Converter">
+  <img src="assets/linux-screenshots/11-video-enhancer.png" width="240" alt="Video Enhancer">
+  <img src="assets/linux-screenshots/12-video-enhancer-settings.png" width="240" alt="Video Enhancer settings">
+</p>
+<p align="center"><sub>Picture Studio Details · Audio Converter · Video Enhancer · Video Enhancer Settings</sub></p>
+
+<p align="center">
+  <img src="assets/linux-screenshots/13-video-analysis.png" width="240" alt="Video Analysis">
+  <img src="assets/linux-screenshots/14-diagnostics.png" width="240" alt="Diagnostics">
+  <img src="assets/linux-screenshots/15-internet-updates.png" width="240" alt="Internet Updates">
+  <img src="assets/linux-screenshots/16-internet-updates-details-1.png" width="240" alt="Internet Updates details one">
+</p>
+<p align="center"><sub>Video Analysis · Diagnostics · Internet Updates · Internet Updates Details</sub></p>
+
+<p align="center">
+  <img src="assets/linux-screenshots/17-internet-updates-details-2.png" width="240" alt="Internet Updates details two">
+  <img src="assets/linux-screenshots/18-internet-updates-details-3.png" width="240" alt="Internet Updates details three">
+  <img src="assets/linux-screenshots/19-smooth-streaming-indexer.png" width="240" alt="Smooth Streaming Indexer">
+  <img src="assets/linux-screenshots/20-smooth-streaming-indexer-details.png" width="240" alt="Smooth Streaming Indexer details">
+</p>
+<p align="center"><sub>Internet Updates Details · Smooth Streaming Indexer · Smooth Streaming Indexer Details</sub></p>
+
 ## Who it is for
 
 Potential users and development partners include content creators, independent video editors, multimedia professionals, small production businesses, digital media enthusiasts and software companies.
